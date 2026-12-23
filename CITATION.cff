@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use the verification scripts or the Lean formalization."
+type: software
+title: "Real zeros of rotated wave functions: Verification scripts"
+authors:
+  - family-names: Choudhary
+    given-names: Evyavan
+    affiliation: Georgia Institute of Technology
+repository-code: "https://github.com/evch40/real-zeros-rotated-wave-functions"
+keywords:
+  - quantum optics
+  - non-Gaussian states
+  - Hermite polynomials
+  - homodyne detection
+  - Lean

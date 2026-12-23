@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+lean/.lake/
+build/
+*.aux
+*.log
+*.out
+*Notes.bib
